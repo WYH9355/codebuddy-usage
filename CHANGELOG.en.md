@@ -4,6 +4,12 @@
 
 All notable changes are documented in this file.
 
+## [1.1.0]
+
+### Changed
+
+- Repository moved to `WYH9355/codebuddy-usage`; removed upstream repository and dead screenshot links.
+
 ## [1.0.19]
 
 ### Added
