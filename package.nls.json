@@ -1,0 +1,17 @@
+{
+  "extension.description": "Show Tencent CodeBuddy credits / remaining quota in the VS Code status bar (auto-fetches the official usage API)",
+  "command.refresh": "CodeBuddy Usage: Refresh quota",
+  "command.setAccessToken": "CodeBuddy Usage: Paste Access Token (when auto-read fails)",
+  "command.fixAuth": "CodeBuddy Usage: Fix sign-in (re-read sign-in state / paste token)",
+  "command.openUsagePage": "CodeBuddy Usage: Open usage page",
+  "command.buddyClaim": "CodeBuddy Usage: Buddy claim credits",
+  "command.buddyDepart": "CodeBuddy Usage: Buddy depart",
+  "command.showLogs": "CodeBuddy Usage: Show logs",
+  "config.title": "CodeBuddy Usage",
+  "config.accessToken": "Manual Access Token (JWT). Normally NOT needed — the extension reads the CodeBuddy extension's sign-in state automatically (macOS / Windows). Fill it only when auto-read fails (CodeBuddy extension not installed, Linux, or the credential store is unavailable). Stored locally only",
+  "config.accessToken.deprecated": "Deprecated: use the command \"CodeBuddy Usage: Paste Access Token\" instead — tokens are now kept in VS Code SecretStorage (encrypted), not in settings.json. A value set here is migrated automatically on the next refresh",
+  "config.refreshIntervalMinutes": "Auto refresh interval (minutes), 0 disables auto refresh",
+  "config.autoCheckin": "Enable automatic daily check-in to claim credits (when disabled, no check-in runs and the hover tooltip hides the check-in status)",
+  "config.apiBase": "API base URL (domestic .cn / international .ai)",
+  "config.buddyTravel": "Enable buddy travel (send your buddy on tasks to earn credits automatically). On by default: each refresh calls the claim / depart APIs on your account once per day, and the tooltip shows the travel countdown / claim / depart actions. Turn it off if you don't want that"
+}

@@ -1,0 +1,152 @@
+{
+	"name": "codebuddy-usage",
+	"displayName": "CodeBuddy Usage",
+	"description": "%extension.description%",
+	"publisher": "singcloud",
+	"version": "1.0.19",
+	"icon": "resources/icon.png",
+	"license": "MIT",
+	"keywords": [
+		"CodeBuddy",
+		"WorkBuddy",
+		"腾讯云代码助手",
+		"credits",
+		"积分",
+		"余量",
+		"usage",
+		"statusbar"
+	],
+	"galleryBanner": {
+		"color": "#1e415e",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/WYH9355/codebuddy-usage.git"
+	},
+	"bugs": {
+		"url": "https://github.com/WYH9355/codebuddy-usage/issues"
+	},
+	"homepage": "https://github.com/WYH9355/codebuddy-usage#readme",
+	"engines": {
+		"vscode": "^1.85.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"onStartupFinished",
+		"onCommand:codebuddyUsage.refresh"
+	],
+	"extensionKind": [
+		"ui"
+	],
+	"main": "./out/extension.js",
+	"l10n": "./l10n",
+	"contributes": {
+		"commands": [
+			{
+				"command": "codebuddyUsage.refresh",
+				"title": "%command.refresh%"
+			},
+			{
+				"command": "codebuddyUsage.setAccessToken",
+				"title": "%command.setAccessToken%"
+			},
+			{
+				"command": "codebuddyUsage.fixAuth",
+				"title": "%command.fixAuth%"
+			},
+			{
+				"command": "codebuddyUsage.openUsagePage",
+				"title": "%command.openUsagePage%"
+			},
+			{
+				"command": "codebuddyUsage.buddyClaim",
+				"title": "%command.buddyClaim%"
+			},
+			{
+				"command": "codebuddyUsage.buddyDepart",
+				"title": "%command.buddyDepart%"
+			},
+			{
+				"command": "codebuddyUsage.showLogs",
+				"title": "%command.showLogs%"
+			}
+		],
+		"configuration": {
+			"title": "%config.title%",
+			"properties": {
+				"codebuddyUsage.accessToken": {
+					"type": "string",
+					"default": "",
+					"scope": "application",
+					"description": "%config.accessToken%",
+					"deprecationMessage": "%config.accessToken.deprecated%"
+				},
+				"codebuddyUsage.refreshIntervalMinutes": {
+					"type": "number",
+					"default": 30,
+					"description": "%config.refreshIntervalMinutes%"
+				},
+				"codebuddyUsage.autoCheckin": {
+					"type": "boolean",
+					"default": true,
+					"description": "%config.autoCheckin%"
+				},
+				"codebuddyUsage.apiBase": {
+					"type": "string",
+					"default": "https://www.workbuddy.cn",
+					"description": "%config.apiBase%"
+				},
+				"codebuddyUsage.buddyTravel": {
+					"type": "boolean",
+					"default": true,
+					"description": "%config.buddyTravel%"
+				}
+			}
+		},
+		"menus": {
+			"commandPalette": [
+				{
+					"command": "codebuddyUsage.refresh",
+					"when": "!remoteName"
+				},
+				{
+					"command": "codebuddyUsage.setAccessToken",
+					"when": "!remoteName"
+				},
+				{
+					"command": "codebuddyUsage.fixAuth",
+					"when": "!remoteName"
+				},
+				{
+					"command": "codebuddyUsage.openUsagePage",
+					"when": "!remoteName"
+				},
+				{
+					"command": "codebuddyUsage.buddyClaim",
+					"when": "!remoteName"
+				},
+				{
+					"command": "codebuddyUsage.buddyDepart",
+					"when": "!remoteName"
+				},
+				{
+					"command": "codebuddyUsage.showLogs",
+					"when": "!remoteName"
+				}
+			]
+		}
+	},
+	"scripts": {
+		"vscode:prepublish": "npm run compile",
+		"compile": "tsc -p ./",
+		"watch": "tsc -watch -p ./"
+	},
+	"devDependencies": {
+		"@types/node": "^20.0.0",
+		"@types/vscode": "^1.85.0",
+		"typescript": "^5.4.0"
+	}
+}
